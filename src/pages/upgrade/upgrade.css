@@ -1,0 +1,77 @@
+.subscription-main {
+  padding: 20px;
+}
+.subscription-main h2 {
+  font-size: 21px;
+  font-weight: 600;
+  color: #000000;
+  margin-top: 20px;
+}
+.subscription-main .gym-growth {
+  padding: 20px 18%;
+}
+.subscription-main .gym-info {
+  margin: 30px 0px;
+}
+.subscription-main .gym-info p {
+  margin: 20px 0px;
+}
+.subscription-main .gym-plan {
+  border: 1px solid #737fcb;
+  border-radius: 20px;
+  padding: 10px;
+  margin: 50px 0px;
+}
+.subscription-main .gym-plan .gym-plan-number {
+  background-color: #e5e7eb;
+  border-radius: 8px;
+  width: 161px;
+  height: 45px;
+  margin: 20px auto;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+  color: #404040;
+  padding: 10px 0px;
+}
+.subscription-main .gym-plan .btn-green {
+  width: 161px;
+  height: 45px;
+  font-size: 16px;
+  color: #404040;
+  border-radius: 8px;
+}
+.subscription-main .gym-plan .renew {
+  font-weight: 500;
+  font-size: 18px;
+  color: #454545;
+  text-align: center;
+  margin: 20px 0px 0px;
+}
+.subscription-main .gym-plan .list-group {
+  border: none;
+}
+.subscription-main .gym-plan .list-group-item {
+  border: none;
+  font-weight: 500;
+  font-size: 18px;
+  display: flex;
+  padding: 0px 0px 20px 20px;
+  position: relative;
+}
+.subscription-main .gym-plan .list-group-item span {
+  position: absolute;
+  left: 0px;
+  top: -3px;
+  height: 14px;
+  width: 14px;
+  border: 1px solid #454545;
+  border-radius: 100px;
+  margin: 10px 10px 0px 0px;
+}
+
+@media screen and (min-width: 1400px) {
+  .subscription-main .gym-growth {
+    padding: 20px 25%;
+  }
+}

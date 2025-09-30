@@ -1,0 +1,117 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 304px;
+  background: #d6e2d9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  overflow-y: auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 0px;
+}
+
+.sidebar-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-items .list-group-item {
+  border: none;
+  cursor: pointer;
+  background-color: #d6e2d9;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333333;
+  margin-bottom: 20px;
+}
+.menu-items .list-group-item:hover {
+  background-color: transparent !important;
+}
+.menu-items .list-group-item img {
+  margin-right: 5px;
+}
+.sidebar .card {
+  background-color: #28a745;
+  border: none;
+  backdrop-filter: blur(25.799999237060547px);
+  margin: 20px;
+  border-radius: 12px;
+  padding: 0px 10px;
+}
+.sidebar .card-body {
+  display: flex;
+  align-items: center;
+}
+.sidebar .card-body h6 {
+  margin: 0px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+.sidebar .logout-btn,
+.sidebar .logout-btn:hover {
+  font-weight: 400;
+  font-size: 18px;
+  color: #333333;
+  background-color: transparent;
+  border: none;
+}
+.sidebar .logout-btn img {
+  margin-right: 5px;
+}
+button.blogout-btn.btn-check:checked + .btn,
+button.logout-btn.btn.active,
+button.logout-btn.btn.show,
+button.logout-btn.btn:first-child:active,
+:not(.btn-check) + button.logout-btn.btn:active {
+  background-color: transparent !important;
+  border: none !important;
+  color: #333333 !important;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  margin-left: 304px;
+  overflow-y: auto;
+}
+.main-content .header {
+  position: relative;
+  background-color: #f9f9fa;
+  padding: 20px;
+}
+.main-content .header h1 {
+  color: #474747;
+  font-weight: 600;
+  font-size: 31px;
+}
+.main-content .profile-img {
+  position: absolute;
+  right: 20px;
+  bottom: -30px;
+}
+.list-button button {
+  background: #f6f6f8;
+  box-shadow: 0px 3px 3px 0px #73737340;
+  border: none;
+  height: 54px;
+  width: 555px;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 400;
+  color: #333333;
+}
+.list-button button:hover {
+  background: #f6f6f8;
+}

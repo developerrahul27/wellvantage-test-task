@@ -1,0 +1,73 @@
+.help-content {
+  padding: 20px;
+}
+.help-content .nav-tabs {
+  border: none;
+}
+.help-content .nav-tabs li {
+  border-bottom: 1px solid #737373;
+}
+.help-content .nav-tabs li .nav-link {
+  font-weight: 600;
+  font-size: 25px;
+  color: #333333;
+  border: none;
+}
+.help-content .nav-tabs li .nav-link.active {
+  color: #28a745;
+  border: none;
+  border-bottom: 4px solid #28a745;
+}
+.help-content h1 {
+  font-weight: 600;
+  font-size: 25px;
+  color: #474747;
+}
+.faq-content {
+  background: linear-gradient(180deg, #f6f6f8 0%, #fbfbfb 100%);
+  padding: 20px;
+  margin: 20px 0px;
+}
+.faq-content h3 {
+  font-weight: 600;
+  font-size: 25px;
+  color: #333333;
+}
+.faq-content .accordion-item {
+  background-color: transparent;
+  border: none;
+}
+.faq-content .accordion-button {
+  background-color: transparent;
+  border: none;
+  font-weight: 500;
+  font-size: 24px;
+  color: #333333;
+  padding: 15px 0px;
+  box-shadow: none;
+}
+.faq-content .accordion-button:focus {
+  outline: none;
+  box-shadow: none;
+}
+.faq-content .accordion-button:not(.collapsed) {
+  background-color: transparent;
+  border: none;
+  color: #333333;
+  box-shadow: none;
+}
+.faq-content .accordion-body {
+  padding: 0px;
+}
+.faq-content .accordion-body p {
+  font-weight: 300;
+  font-size: 23px;
+}
+.faq-content .links {
+  color: #1d7885;
+  font-weight: 600;
+  font-size: 24px;
+  display: block;
+  margin: 20px 0px;
+  font-style: italic;
+}

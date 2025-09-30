@@ -1,0 +1,23 @@
+.advertise-content {
+  padding: 20px;
+}
+.advertise-content h2 {
+  font-weight: 600;
+  font-size: 30px;
+  color: #333333;
+  margin: 20px 0px 40px;
+}
+.advertise-content textarea{
+    height:226px
+}
+.advertise-content .or-text{
+    font-weight: 600;
+    font-size: 25px;
+    color: #333333;
+    text-align: center;
+    margin: 50px 0px 20px;
+}
+.advertise-content .btn-green{
+    width: 393px;
+    height: 55px;
+}

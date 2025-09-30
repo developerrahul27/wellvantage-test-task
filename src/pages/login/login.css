@@ -1,0 +1,16 @@
+.login-div .btn-otp {
+  background: #28a745;
+  width: 120px;
+}
+.login-div{
+    height: 100vh;
+    overflow: auto;
+}
+.login-div .link{
+    color: #1D7885;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    margin: 20px 0px;
+    cursor: pointer;
+}

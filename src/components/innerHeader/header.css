@@ -1,0 +1,9 @@
+.header{
+    background-color: #F9F9FA;
+    height: 95px;
+}
+.header h1{
+    font-size: 31px;
+    font-weight: 600;
+    color: #474747;
+}

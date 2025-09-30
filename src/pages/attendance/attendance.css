@@ -1,0 +1,33 @@
+.attendance-content {
+  padding: 20px;
+  margin-top: 20px;
+}
+.attendance-content h2 {
+  font-weight: 600;
+  font-size: 30px;
+}
+.attendance-content button {
+  height: 55px;
+  width: 393px;
+}
+.attendance-content .button-goal {
+  margin: 40px 0px 0px 17%;
+}
+.common-form {
+  position: relative;
+}
+.common-form textarea.form-control {
+  height: 191px;
+}
+.delete-div {
+  position: absolute;
+  top: 12%;
+  right: 6%;
+  cursor: pointer;
+}
+.delete-div1 {
+  position: absolute;
+  bottom: 35%;
+  right: 6%;
+  cursor: pointer;
+}

@@ -1,0 +1,28 @@
+.notification-content {
+  padding: 20px;
+}
+.notification-content .common-form textarea {
+  border: 2px solid #f5f5f7;
+  box-shadow: 0px 4px 6px 0px #5d5d5d40;
+  border-radius: 10px;
+  height: 380px;
+  resize: none;
+}
+.notification-content .common-form .form-control:focus{
+    border-color: #f5f5f7;
+}
+.notification-content .btn-green {
+  width: 393px;
+  height: 55px;
+}
+.notification-content .form-group {
+  position: relative;
+}
+.notification-content .form-group span {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  font-weight: 500;
+  font-size: 24px;
+  color: #fe9832;
+}

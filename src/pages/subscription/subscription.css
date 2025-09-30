@@ -1,0 +1,51 @@
+.subscription-content {
+  padding: 20px;
+}
+.subscription-content .subscription-header {
+  margin: 20px 0px;
+}
+.subscription-content .subscription-header h2 {
+  color: #000000;
+  font-weight: 600;
+  font-size: 25px;
+}
+.subscription-content .subscription-header p {
+  font-weight: 600;
+  font-size: 25px;
+  color: #737373;
+}
+.subscription-content .current-plan {
+  background: linear-gradient(90deg, #f6f6f8 0%, #fbfbfb 100%);
+  padding: 20px;
+}
+.subscription-content .current-plan h3 {
+  color: #333333;
+  font-weight: 600;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.subscription-content .current-plan-detail h4 {
+  font-weight: 500;
+  font-size: 25px;
+  color: #737373;
+  margin-bottom: 20px;
+}
+.subscription-content .current-plan-detail p {
+  color: #28a745;
+  font-weight: 500;
+  font-size: 18px;
+}
+.subscription-content .plan-info{
+    padding: 20px;
+    background: linear-gradient(90deg, #F6F6F8 0%, #FBFBFB 100%);
+    margin: 20px 0px;
+}
+.subscription-content .plan-info p{
+    font-weight: 500;
+    font-size: 25px;
+    color: #737373;
+}
+.subscription-content .btn-green{
+    width: 393px;
+    height: 55px;
+}

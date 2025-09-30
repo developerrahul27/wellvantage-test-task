@@ -1,0 +1,41 @@
+.edit-profile{
+    padding: 20px;
+}
+.edit-profile .form-label {
+  color: #737373;
+  font-weight: 500;
+  font-size: 20px;
+}
+.edit-profile .form-control {
+  box-shadow: 0px 0px 2px 2px #d9d9d9;
+  border: none;
+  height: 55px;
+}
+.edit-profile .input-group {
+  box-shadow: 0px 0px 2px 2px #d9d9d9;
+  border: none;
+  height: 55px;
+  border-radius: 0.375rem;
+}
+.edit-profile .input-group .form-select {
+  background-color: #d9d9d9;
+  cursor: pointer;
+}
+.edit-profile .input-group .form-select:focus {
+  box-shadow: none;
+  border: none;
+}
+.edit-profile .input-group .form-control {
+  box-shadow: none;
+}
+.edit-profile .btn-verify {
+  background: #28a745;
+  width: 88px;
+}
+.edit-profile .otp-box {
+  width: 70%;
+  margin-top: 20px;
+}
+.edit-profile button{
+    width: 393px;
+}

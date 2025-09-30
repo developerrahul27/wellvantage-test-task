@@ -1,0 +1,159 @@
+.full-height-col {
+  height: 100vh;
+}
+.left-content {
+  position: relative;
+  background-color: #28a745;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.left-content .arrow-link {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  cursor: pointer;
+}
+.right-content {
+  text-align: center;
+  padding: 0px 20px;
+}
+.right-content h1 {
+  font-weight: 600;
+  font-size: 31px;
+  color: #333333;
+}
+.right-content p {
+  font-weight: 600;
+  font-size: 25px;
+}
+.right-content button.outline-btn {
+  box-shadow: 0px 0px 2px 2px #d9d9d9;
+  border-radius: 8px;
+  height: 55px;
+  width: 393px;
+  background: transparent;
+  color: #333333;
+  font-size: 25px;
+  font-weight: 500;
+  border: none;
+}
+button.outline-btn.btn-check:checked + .btn,
+button.outline-btn.btn.active,
+button.outline-btn.btn.show,
+button.outline-btn.btn:first-child:active,
+:not(.btn-check) + button.outline-btn.btn:active {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  color: #333333 !important;
+}
+.right-content .or-content {
+  font-size: 25px;
+  font-weight: 600;
+  color: #333333;
+}
+.right-content .btn-black {
+  background-color: #333333;
+  border-radius: 15px;
+  width: 393px;
+  height: 55px;
+  border: none;
+  font-size: 25px;
+  font-weight: 600;
+}
+.right-content .btn-black:hover {
+  background-color: #333333;
+}
+button.btn-black.btn-check:checked + .btn,
+button.btn-black.btn.active,
+button.btn-black.btn.show,
+button.btn-black.btn:first-child:active,
+:not(.btn-check) + button.btn-black.btn:active {
+  background-color: #333333 !important;
+  border-color: #333333 !important;
+}
+.right-content .detail {
+  display: block;
+  text-align: left;
+  margin: 30px 0px 0px;
+  overflow: auto;
+  height: calc(100vh - 300px);
+}
+.right-content .detail p {
+  font-size: 18px;
+}
+.right-content .btn-green {
+  width: 393px;
+}
+.right-content .inner-detail {
+  padding: 20px 10px;
+}
+.right-content .inner-detail p {
+  font-weight: 600;
+  font-size: 15px;
+  color: #737373;
+  margin-bottom: 30px;
+}
+.right-content .inner-detail .form-label {
+  color: #737373;
+  font-weight: 500;
+  font-size: 20px;
+}
+.right-content .inner-detail .form-control {
+  box-shadow: 0px 0px 2px 2px #d9d9d9;
+  border: none;
+  height: 55px;
+}
+.right-content .inner-detail .input-group {
+  box-shadow: 0px 0px 2px 2px #d9d9d9;
+  border: none;
+  height: 55px;
+  border-radius: 0.375rem;
+}
+.right-content .inner-detail .input-group .form-select {
+  background-color: #d9d9d9;
+  cursor: pointer;
+}
+.right-content .inner-detail .input-group .form-select:focus {
+  box-shadow: none;
+  border: none;
+}
+.right-content .inner-detail .input-group .form-control {
+  box-shadow: none;
+}
+.right-content .inner-detail .btn-verify {
+  background: #28a745;
+  width: 88px;
+}
+.right-content .inner-detail .otp-box {
+  width: 49%;
+  margin: auto;
+}
+.right-content .inner-detail .otp-box .form-control {
+  height: 45px;
+}
+.right-content .inner-detail .check-agree {
+  text-align: center;
+}
+.right-content .inner-detail .check-agree .form-check .form-check-input {
+  float: none;
+  margin-left: 0px;
+}
+.right-content .inner-detail .check-agree .form-check label {
+  font-weight: 400;
+  font-size: 15px;
+  color: #333333;
+  margin: 7px 0px 0px 10px;
+}
+.right-content .inner-detail .check-agree .form-check label a {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1d7885;
+}
+.right-content .inner-detail .check-agree input{
+    border: 2px solid #737373;
+    border-radius: 100px;
+    height: 30px;
+    width: 30px;
+}
